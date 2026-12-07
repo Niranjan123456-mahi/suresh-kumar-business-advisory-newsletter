@@ -1,0 +1,1 @@
+No genuine viewport screenshots were captured: browser automation was blocked in the preparation environment. Please perform the six viewport checks locally and save real screenshots here. Gmail, Outlook and Apple Mail remain NOT_TESTED.
