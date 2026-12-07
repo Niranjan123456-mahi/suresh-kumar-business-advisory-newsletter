@@ -24,7 +24,7 @@ Prepared using Python 3.13 in a sandboxed Linux environment. Browser automation 
 LIMITATIONS / REQUIRED REVIEW
 The six viewport checks were completed in Chrome DevTools responsive mode. Gmail, Outlook and Apple Mail compatibility still require separate genuine tests; if authorized access is unavailable, retain NOT_TESTED in the compatibility report. Local destination pages are previews only and do not perform live actions.
 
-GitHub repository URL: [ADD YOUR GITHUB REPOSITORY URL IF USED]
+GitHub repository URL:https://github.com/Niranjan123456-mahi/suresh-kumar-business-advisory-newsletter.git
 Google Drive folder URL: https://drive.google.com/drive/folders/1cqLbGCDo5w7dytiL-iegmIMUdVdE-_IY?usp=sharing
 
 Do not include credentials, passwords or private account tokens in this submission.
